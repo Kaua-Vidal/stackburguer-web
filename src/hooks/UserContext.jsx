@@ -13,11 +13,11 @@ export const UserProvider = ({ children }) => {
 
   const logout = () => {
     setUserInfo({});
-    localStorage.removeItem('devburguer:userData');
+    localStorage.removeItem('stackburguer:userData');
   };
 
   useEffect(() => {
-    const userInfoLocalStorage = localStorage.getItem('devburguer:userData');
+    const userInfoLocalStorage = localStorage.getItem('stackburguer:userData');
 
     if (userInfoLocalStorage) {
       setUserInfo(JSON.parse(userInfoLocalStorage));

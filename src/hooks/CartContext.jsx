@@ -84,11 +84,11 @@ const decreaseProduct = (productId) => {
 }
 
 const updateLocalStorage = (products) => {
-    localStorage.setItem('devburguer:cartInfo', JSON.stringify(products))
+    localStorage.setItem('stackburguer:cartInfo', JSON.stringify(products))
 }
 
 useEffect( () => {
-    const clientCartData = localStorage.getItem('devburguer:cartInfo')
+    const clientCartData = localStorage.getItem('stackburguer:cartInfo')
 
     if(clientCartData) {
         setCartProducts(JSON.parse(clientCartData))
